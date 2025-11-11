@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R4FunD - Every Step, A Seed of Life</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter font setup -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a1a; /* Dark Black Background */
+            color: #e0e0e0; /* Light Gray Text */
+            scroll-behavior: smooth;
+        }
+        .text-orange-brand { color: #FF7F00; } /* Brand Orange Color */
+        .bg-orange-brand { background-color: #FF7F00; }
+        .border-orange-brand { border-color: #FF7F00; }
+        .hero-bg {
+            /* Orange-Black themed placeholder background */
+            background-image: url('https://placehold.co/1200x600/1a1a1a/FF7F00?text=R4FunD%0ARunning+%26+Cycling+For+Charity'); 
+            background-size: cover;
+            background-position: center;
+        }
+        /* Ensure logo displays correctly on dark background */
+        .logo-img {
+            height: 40px; /* Adjust logo size */
+            width: auto;
+        }
+    </style>
+</head>
+<body class="text-gray-200">
+
+    <!-- Header / Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-black shadow-lg">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#home" class="flex items-center space-x-2">
+                <!-- NEW LOGO INTEGRATED HERE -->
+                <img src="https://i.imgur.com/8QG3L9Z.png" alt="R4FunD Logo" class="logo-img">
+                <span class="text-2xl font-bold text-orange-brand hidden md:inline">R4FunD</span> 
+            </a>
+            <div class="hidden md:flex space-x-8 text-lg font-medium">
+                <a href="#about" class="hover:text-orange-brand transition duration-300">How It Works</a>
+                <a href="#impact" class="hover:text-orange-brand transition duration-300">Our Impact</a>
+                <a href="#membership" class="hover:text-orange-brand transition duration-300">Membership</a>
+                <a href="#connect" class="hover:text-orange-brand transition duration-300">Connect App</a>
+            </div>
+            <a href="#membership" class="bg-orange-brand text-black px-5 py-2 rounded-full font-semibold hover:bg-orange-600 transition duration-300 shadow-md">
+                Join Now
+            </a>
+        </nav>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero-bg py-24 md:py-32 flex items-center justify-center text-center">
+        <div class="bg-black bg-opacity-70 p-8 rounded-xl max-w-4xl mx-4 border-t-4 border-orange-brand">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-4">
+                <span class="text-orange-brand">R4FunD</span> - Every Step, A Seed of Life
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-8">
+                Convert your running and cycling kilometers into meaningful gifts for the community and children in remote areas.
+            </p>
+            <a href="#connect" class="bg-orange-brand text-black px-8 py-4 rounded-full text-xl font-bold hover:bg-orange-600 transition duration-300 shadow-2xl transform hover:scale-105 inline-block">
+                Start Donating with Fitness
+            </a>
+        </div>
+    </section>
+
+    <!-- 2. Mechanism Section - How it Works -->
+    <section id="about" class="py-16 md:py-24 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-orange-brand">Simple Mechanism</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Step 1: Connect -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg text-center hover:shadow-xl transition duration-300 border-t-4 border-orange-brand">
+                    <div class="text-5xl mb-4 text-orange-brand">1</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-white">Connect Your App</h3>
+                    <p class="text-gray-400">Link your Strava or other fitness tracking apps so R4FunD can automatically record your cycling and running data.</p>
+                </div>
+                <!-- Step 2: Accumulate -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg text-center hover:shadow-xl transition duration-300 border-t-4 border-orange-brand">
+                    <div class="text-5xl mb-4 text-orange-brand">2</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-white">Earn Rewards Points</h3>
+                    <p class="text-gray-400">Every kilometer you complete is converted into R4Points, accumulating in your personal profile.</p>
+                </div>
+                <!-- Step 3: Redeem -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg text-center hover:shadow-xl transition duration-300 border-t-4 border-orange-brand">
+                    <div class="text-5xl mb-4 text-orange-brand">3</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-white">Donate & Redeem</h3>
+                    <p class="text-gray-400">Use your R4Points to donate to charitable projects or redeem meaningful community gifts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Impact Section - Charity Projects -->
+    <section id="impact" class="py-16 md:py-24 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-white">Our <span class="text-orange-brand">R4Points</span> Impact</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Project 1: Trees -->
+                <div class="bg-gray-900 p-6 rounded-xl shadow-md text-center">
+                    <img src="https://placehold.co/100x100/10b981/ffffff?text=Tree" alt="Plant a Tree" class="mx-auto mb-4 rounded-full border-2 border-orange-brand">
+                    <h3 class="text-xl font-semibold mb-2 text-white">Planting Green Trees</h3>
+                    <p class="text-orange-brand font-bold text-lg">50 R4Points / Tree</p>
+                    <p class="text-gray-400 mt-2">Contribute to reforestation and environmental improvement.</p>
+                </div>
+                <!-- Project 2: Books -->
+                <div class="bg-gray-900 p-6 rounded-xl shadow-md text-center">
+                    <img src="https://placehold.co/100x100/3b82f6/ffffff?text=Book" alt="School Supplies" class="mx-auto mb-4 rounded-full border-2 border-orange-brand">
+                    <h3 class="text-xl font-semibold mb-2 text-white">School Supplies</h3>
+                    <p class="text-orange-brand font-bold text-lg">20 R4Points / Set</p>
+                    <p class="text-gray-400 mt-2">Bringing knowledge to children in remote areas.</p>
+                </div>
+                <!-- Project 3: Milk -->
+                <div class="bg-gray-900 p-6 rounded-xl shadow-md text-center">
+                    <img src="https://placehold.co/100x100/f59e0b/ffffff?text=Milk" alt="Milk Donation" class="mx-auto mb-4 rounded-full border-2 border-orange-brand">
+                    <h3 class="text-xl font-semibold mb-2 text-white">Milk Donation</h3>
+                    <p class="text-orange-brand font-bold text-lg">10 R4Points / Box</p>
+                    <p class="text-gray-400 mt-2">Improving nutrition for underprivileged children.</p>
+                </div>
+                <!-- Project 4: Clothes -->
+                <div class="bg-gray-900 p-6 rounded-xl shadow-md text-center">
+                    <img src="https://placehold.co/100x100/ef4444/ffffff?text=Clothes" alt="Warm Clothes" class="mx-auto mb-4 rounded-full border-2 border-orange-brand">
+                    <h3 class="text-xl font-semibold mb-2 text-white">Warm Winter Clothes</h3>
+                    <p class="text-orange-brand font-bold text-lg">40 R4Points / Shirt</p>
+                    <p class="text-gray-400 mt-2">Providing warmth to children during the cold season.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Membership Section - Membership & Funds -->
+    <section id="membership" class="py-16 md:py-24 bg-orange-brand text-black">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Become an <span class="text-black">R4FunD Premium</span> Member</h2>
+            <p class="text-xl mb-8 max-w-3xl mx-auto opacity-90 text-gray-900">
+                Joining membership not only grants app privileges but also directly contributes to the charity fund, ensuring the project's sustainability.
+            </p>
+
+            <div class="bg-gray-900 text-white p-8 rounded-xl shadow-2xl max-w-lg mx-auto border-t-4 border-white">
+                <div class="mb-6">
+                    <h3 class="text-2xl font-extrabold text-orange-brand">Contribution Structure</h3>
+                    <p class="text-4xl font-bold mt-2 text-white">99.000 VNĐ / Month</p>
+                </div>
+                <div class="space-y-3 text-left">
+                    <div class="flex justify-between items-center text-lg font-medium">
+                        <span><span class="font-extrabold text-orange-brand">80%</span> Charity Fund</span>
+                        <span class="text-orange-brand">80%</span>
+                    </div>
+                    <div class="flex justify-between items-center text-lg font-medium">
+                        <span><span class="font-extrabold text-white">20%</span> Website Maintenance</span>
+                        <span class="text-white">20%</span>
+                    </div>
+                    <div class="pt-4 border-t border-gray-700">
+                        <p class="text-sm italic text-gray-400">Members receive better point conversion rates and transparent fund reports.</p>
+                    </div>
+                </div>
+                <button onclick="showModal()" class="w-full mt-8 bg-orange-brand text-black text-xl font-bold py-3 rounded-lg hover:bg-orange-600 transition duration-300">
+                    Register for Premium
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. App Integration Section - Connect App -->
+    <section id="connect" class="py-16 md:py-24 bg-gray-900">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-white">Connect to Your Favorite Fitness App Now</h2>
+            <p class="text-lg text-gray-400 mb-8 max-w-2xl mx-auto">
+                R4FunD works by securely connecting with leading sports apps to collect your distance (km) data.
+            </p>
+            
+            <div id="integration-status" class="flex justify-center items-center space-x-8">
+                <!-- Strava Connect Button -->
+                <div class="p-6 bg-gray-800 rounded-xl shadow-lg w-64">
+                    <img src="https://placehold.co/100x30/fc4c02/ffffff?text=STRAVA" alt="Strava Logo" class="mx-auto mb-4">
+                    <button id="strava-btn" onclick="connectApp('Strava')" class="bg-orange-500 text-black w-full py-2 rounded-lg font-semibold hover:bg-orange-600 transition duration-300">
+                        Connect Strava
+                    </button>
+                </div>
+
+                <!-- Generic App Connect Button -->
+                <div class="p-6 bg-gray-800 rounded-xl shadow-lg w-64">
+                    <img src="https://placehold.co/100x30/3b82f6/ffffff?text=FITNESS+APP" alt="Fitness App Logo" class="mx-auto mb-4">
+                    <button id="fitness-btn" onclick="connectApp('Fitness App')" class="bg-blue-500 text-white w-full py-2 rounded-lg font-semibold hover:bg-blue-600 transition duration-300">
+                        Connect Other App
+                    </button>
+                </div>
+            </div>
+
+            <div id="connection-message" class="mt-8 p-4 bg-yellow-900 text-yellow-200 rounded-lg max-w-lg mx-auto shadow-md hidden">
+                <!-- Connection message will appear here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Real-time Tracker - Impact Tracker (Simple Simulation) -->
+    <section class="py-16 bg-orange-brand text-black">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-8">Total Impact Created</h2>
+            <div class="flex justify-around flex-wrap gap-6">
+                <div class="flex flex-col items-center">
+                    <span id="km-count" class="text-5xl font-extrabold text-black">1,250,000</span>
+                    <span class="text-xl mt-1 text-gray-900">KM Recorded</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <span id="tree-count" class="text-5xl font-extrabold text-black">25,000</span>
+                    <span class="text-xl mt-1 text-gray-900">Trees Planted</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <span id="book-count" class="text-5xl font-extrabold text-black">62,500</span>
+                    <span class="text-xl mt-1 text-gray-900">School Supply Sets Donated</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-10">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex flex-col md:flex-row justify-between items-center border-b border-gray-700 pb-6 mb-6">
+                <a href="#" class="flex items-center space-x-2">
+                    <!-- LOGO IN FOOTER -->
+                    <img src="https://i.imgur.com/8QG3L9Z.png" alt="R4FunD Logo" class="logo-img">
+                    <span class="text-2xl font-bold text-orange-brand hidden md:inline">R4FunD</span>
+                </a>
+                <div class="flex space-x-6 text-sm mt-4 md:mt-0">
+                    <a href="#" class="hover:text-orange-brand">Contact Us</a>
+                    <a href="#" class="hover:text-orange-brand">Privacy Policy</a>
+                    <a href="#" class="hover:text-orange-brand">Fund Transparency</a>
+                </div>
+            </div>
+            <p class="text-sm text-gray-400">&copy; 2025 R4FunD. Run, Cycle, Connect & Donate. Proudly 80% for the community.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Membership Registration Simulation -->
+    <div id="modal-membership" class="fixed inset-0 bg-black bg-opacity-75 hidden items-center justify-center z-50">
+        <div class="bg-gray-900 p-8 rounded-xl shadow-2xl max-w-md w-full mx-4 border-t-4 border-orange-brand">
+            <h3 class="text-2xl font-bold text-orange-brand mb-4">Register for <span class="text-white">Premium Membership</span></h3>
+            <p class="text-gray-300 mb-6">You are registering for the Premium package at 99.000 VNĐ/Month. 80% of the fee will be allocated to the charity fund.</p>
+            
+            <input type="text" placeholder="Your Name" class="w-full p-3 mb-4 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-brand bg-gray-800 text-white">
+            <input type="email" placeholder="Email (for benefits)" class="w-full p-3 mb-6 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-brand bg-gray-800 text-white">
+
+            <div class="flex justify-between">
+                <button onclick="hideModal()" class="bg-gray-700 text-white px-6 py-3 rounded-lg font-semibold hover:bg-gray-600 transition duration-300">
+                    Cancel
+                </button>
+                <button onclick="processMembership()" class="bg-orange-brand text-black px-6 py-3 rounded-lg font-semibold hover:bg-orange-600 transition duration-300">
+                    Confirm Payment
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        // API Key (empty string for Canvas environment)
+        const apiKey = ""; 
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+
+        // Utility function for exponential backoff (for API calls)
+        async function fetchWithRetry(url, options, maxRetries = 5) {
+            for (let i = 0; i < maxRetries; i++) {
+                try {
+                    const response = await fetch(url, options);
+                    if (response.status === 429 && i < maxRetries - 1) {
+                        const delay = Math.pow(2, i) * 1000;
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        continue;
+                    }
+                    if (!response.ok) {
+                        const errorData = await response.json();
+                        throw new Error(`API error: ${response.status} - ${errorData.error.message}`);
+                    }
+                    return response;
+                } catch (error) {
+                    if (i === maxRetries - 1) throw error;
+                    // Retrying for network errors or specific non-429 codes that might be transient
+                    const delay = Math.pow(2, i) * 1000;
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                }
+            }
+        }
+
+        // LLM Feature: Generate a personalized motivational quote for the user
+        async function generateQuote(userGoal) {
+            const quoteContainer = document.getElementById('motivation-quote');
+            quoteContainer.innerHTML = '<span class="text-orange-brand">Loading inspiration...</span>';
+
+            const userQuery = `Write a short, powerful, and inspiring motivational quote (about 15-20 words) for a user who is about to start running or cycling. The quote should encourage them to connect their personal fitness to a greater good, like helping the community or the environment, which is the mission of R4FunD.`;
+            const systemPrompt = `Act as a charismatic and encouraging fitness mentor. Provide only the quote, without any introductory or concluding text. Translate the final quote into Vietnamese.`;
+            
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+            };
+
+            try {
+                const response = await fetchWithRetry(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                const result = await response.json();
+                const text = result.candidates?.[0]?.content?.parts?.[0]?.text || "Mỗi giọt mồ hôi hôm nay là một mầm xanh cho tương lai.";
+                quoteContainer.innerHTML = `<p class="italic text-lg text-gray-400">${text}</p>`;
+
+            } catch (error) {
+                console.error("Error generating quote:", error);
+                quoteContainer.innerHTML = `<p class="italic text-lg text-red-400">Không thể tải động lực. Đừng bỏ cuộc!</p>`;
+            }
+        }
+
+        // Hàm hiển thị modal
+        function showModal() {
+            document.getElementById('modal-membership').classList.remove('hidden');
+            document.getElementById('modal-membership').classList.add('flex');
+        }
+
+        // Hàm ẩn modal
+        function hideModal() {
+            document.getElementById('modal-membership').classList.remove('flex');
+            document.getElementById('modal-membership').classList.add('hidden');
+        }
+
+        // Hàm xử lý đăng ký hội viên
+        function processMembership() {
+            hideModal();
+            const messageBox = document.getElementById('connection-message');
+            messageBox.classList.remove('hidden', 'bg-yellow-900', 'text-yellow-200');
+            messageBox.classList.add('bg-orange-brand', 'text-black');
+            messageBox.innerHTML = `🎉 **CONGRATULATIONS!** You have successfully registered for Premium Membership. Thank you for contributing 80% of the fee to the R4FunD charity fund!`;
+        }
+
+        // Hàm mô phỏng kết nối ứng dụng
+        function connectApp(appName) {
+            const messageBox = document.getElementById('connection-message');
+            const buttonId = appName === 'Strava' ? 'strava-btn' : 'fitness-btn';
+            const button = document.getElementById(buttonId);
+            
+            // Set default state
+            messageBox.classList.add('hidden');
+            button.disabled = true;
+            button.textContent = `Connecting...`;
+            button.classList.remove('bg-orange-500', 'hover:bg-orange-600', 'bg-blue-500', 'hover:bg-blue-600');
+            button.classList.add('bg-gray-600', 'cursor-not-allowed');
+
+            // Simulate connection process (2 seconds)
+            setTimeout(() => {
+                button.textContent = `Connected (${appName})`;
+                button.classList.remove('bg-gray-600');
+                button.classList.add('bg-orange-brand'); // Orange color for connected button
+                
+                messageBox.classList.remove('hidden', 'bg-yellow-900', 'text-yellow-200');
+                messageBox.classList.add('bg-orange-brand', 'text-black');
+                messageBox.innerHTML = `✅ **Connection Successful!** R4FunD is now recording your distance from ${appName}. Start running or cycling now!`;
+
+            }, 2000);
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Run LLM quote generation when the page loads
+        window.onload = function() {
+            generateQuote();
+        };
+
+    </script>
+
+</body>
+</html>
